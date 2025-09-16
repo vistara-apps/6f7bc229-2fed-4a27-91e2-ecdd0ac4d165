@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "CoinFlip Royale",
+    "subtitle": "Built with Zara",
+    "description": "CoinFlip Royale is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app",
+    "splashImageUrl": "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app/image.png",
+    "tagline": "CoinFlip Royale",
+    "screenshotUrls": [
+      "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app/screenshot.png",
+      "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://6f7bc2292fed4a2791e2ecdd0ac4d165-ofls.vercel.app/api/webhook"
+  }
+}

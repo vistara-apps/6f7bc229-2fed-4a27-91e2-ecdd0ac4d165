@@ -20,7 +20,13 @@
       "https://coinflip-royale.vercel.app/screenshot3.png"
     ],
     "primaryCategory": "gaming",
-    "tags": ["gaming", "betting", "crypto", "base", "miniapp"],
+    "tags": [
+      "gaming",
+      "betting",
+      "crypto",
+      "base",
+      "miniapp"
+    ],
     "heroImageUrl": "https://coinflip-royale.vercel.app/hero.png",
     "tagline": "Flip for crypto",
     "ogTitle": "CoinFlip Royale - Flip for Crypto",
