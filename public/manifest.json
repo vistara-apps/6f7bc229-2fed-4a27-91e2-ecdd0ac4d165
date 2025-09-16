@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJjb2luZmxpcC1yb3lhbGUudmVyY2VsLmFwcCJ9",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "CoinFlip Royale",
+    "homeUrl": "https://coinflip-royale.vercel.app",
+    "iconUrl": "https://coinflip-royale.vercel.app/icon.png",
+    "splashImageUrl": "https://coinflip-royale.vercel.app/splash.png",
+    "splashBackgroundColor": "#1a1a2e",
+    "webhookUrl": "https://coinflip-royale.vercel.app/api/webhook",
+    "subtitle": "Flip for crypto. Simple, fair, and fun.",
+    "description": "A fast-paced coin flip game for Base Wallet users, allowing them to participate in quick, fair-odds crypto betting.",
+    "screenshotUrls": [
+      "https://coinflip-royale.vercel.app/screenshot1.png",
+      "https://coinflip-royale.vercel.app/screenshot2.png",
+      "https://coinflip-royale.vercel.app/screenshot3.png"
+    ],
+    "primaryCategory": "gaming",
+    "tags": ["gaming", "betting", "crypto", "base", "miniapp"],
+    "heroImageUrl": "https://coinflip-royale.vercel.app/hero.png",
+    "tagline": "Flip for crypto",
+    "ogTitle": "CoinFlip Royale - Flip for Crypto",
+    "ogDescription": "Simple, fair, and fun crypto betting on Base",
+    "ogImageUrl": "https://coinflip-royale.vercel.app/og.png"
+  }
+}
